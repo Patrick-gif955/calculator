@@ -27,7 +27,7 @@ JavaScript (ES6)
 Live Demonstration
 
 You can view the live version of the calculator here:
-[calculator]()
+[calculator]( https://patrick-gif955.github.io/calculator/)
 
 Project Structure
 CalculatorApp/
